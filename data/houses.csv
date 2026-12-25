@@ -1,0 +1,21 @@
+listing_url,date_collected,price_usd,size_sqm,bedrooms,bathrooms,district,property_type
+example.com/1,2026-12-25,85000,55,1,1,Chamkarmon,Condo
+example.com/2,2026-12-25,120000,75,2,2,Chamkarmon,Condo
+example.com/3,2026-12-25,65000,45,1,1,Sen Sok,Condo
+example.com/4,2026-12-25,145000,95,3,2,Toul Kork,Condo
+example.com/5,2026-12-25,200000,140,3,3,BKK1,Condo
+example.com/6,2026-12-25,95000,65,2,1,Sen Sok,Condo
+example.com/7,2026-12-25,175000,110,3,2,BKK1,Condo
+example.com/8,2026-12-25,78000,50,1,1,Russey Keo,Condo
+example.com/9,2026-12-25,160000,100,2,2,Chamkarmon,Condo
+example.com/10,2026-12-25,110000,80,2,2,Toul Kork,Condo
+example.com/11,2026-12-25,250000,180,4,3,BKK1,Villa
+example.com/12,2026-12-25,180000,150,3,2,Sen Sok,Villa
+example.com/13,2026-12-25,320000,220,4,4,Chamkarmon,Villa
+example.com/14,2026-12-25,210000,170,3,3,Toul Kork,Villa
+example.com/15,2026-12-25,135000,120,3,2,Dangkao,House
+example.com/16,2026-12-25,90000,85,2,1,Dangkao,House
+example.com/17,2026-12-25,275000,200,4,3,Sen Sok,Villa
+example.com/18,2026-12-25,155000,130,3,2,Russey Keo,House
+example.com/19,2026-12-25,400000,280,5,4,BKK1,Villa
+example.com/20,2026-12-25,105000,90,2,2,Dangkao,House
